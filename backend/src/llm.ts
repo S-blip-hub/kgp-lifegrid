@@ -23,7 +23,7 @@ export function modelFromEnv(env: NodeJS.ProcessEnv = process.env): ChatModel | 
         method: "POST",
         headers: { "Content-Type": "application/json", ...(env.LLM_API_KEY ? { Authorization: `Bearer ${env.LLM_API_KEY}` } : {}) },
         body: JSON.stringify({ model: name, messages, temperature: 0, response_format: { type: "json_object" } }),
-        signal: AbortSignal.timeout(60_000),
+        signal: AbortSignal.timeout(240_000),
       });
       if (!res.ok) throw new Error(`model server answered ${res.status}`);
       const body = (await res.json()) as { choices?: { message?: { content?: string } }[] };
