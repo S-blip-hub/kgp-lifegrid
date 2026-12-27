@@ -1,0 +1,250 @@
+[
+ {
+  "text": "My roommate fainted in the washroom and is not responding",
+  "category": "MED"
+ },
+ {
+  "text": "Someone fell from a cycle near the tennis courts and his knee is bleeding a lot",
+  "category": "MED"
+ },
+ {
+  "text": "Friend is having trouble breathing after eating peanuts",
+  "category": "MED"
+ },
+ {
+  "text": "Ek ladka behosh ho gaya hai mess ke bahar",
+  "category": "MED"
+ },
+ {
+  "text": "He has very high fever since morning and is talking nonsense",
+  "category": "MED"
+ },
+ {
+  "text": "I think my wrist is broken after the football match, it hurts badly",
+  "category": "MED"
+ },
+ {
+  "text": "Bhai ka sar phat gaya hai, khoon nikal raha hai",
+  "category": "MED"
+ },
+ {
+  "text": "She has been vomiting for hours and cannot stand up",
+  "category": "MED"
+ },
+ {
+  "text": "Senior having a seizure in the common room, please come",
+  "category": "MED"
+ },
+ {
+  "text": "Uncle at the canteen has pain in his chest and left arm",
+  "category": "MED"
+ },
+ {
+  "text": "Got burnt with boiling water in the pantry, skin is peeling",
+  "category": "MED"
+ },
+ {
+  "text": "Dost ko saans lene mein dikkat ho rahi hai",
+  "category": "MED"
+ },
+ {
+  "text": "Two groups are fighting outside the main gate",
+  "category": "FGT"
+ },
+ {
+  "text": "Some outsiders are beating a student near the shops",
+  "category": "FGT"
+ },
+ {
+  "text": "Common room mein maar peet ho rahi hai",
+  "category": "FGT"
+ },
+ {
+  "text": "A guy just punched my friend and more people are joining in",
+  "category": "FGT"
+ },
+ {
+  "text": "They are throwing chairs at each other in the mess",
+  "category": "FGT"
+ },
+ {
+  "text": "Hall ke bahar jhagda ho gaya, lathi leke aaye hain",
+  "category": "FGT"
+ },
+ {
+  "text": "Drunk men are pushing students around at the bus stop",
+  "category": "FGT"
+ },
+ {
+  "text": "There is a brawl after the inter-hall match",
+  "category": "FGT"
+ },
+ {
+  "text": "Woh log usko ghasit ke le ja rahe hain, jaldi aao",
+  "category": "FGT"
+ },
+ {
+  "text": "Someone is swinging a cricket bat at people in the corridor",
+  "category": "FGT"
+ },
+ {
+  "text": "A man has been following me from the library to my hall",
+  "category": "HAR"
+ },
+ {
+  "text": "Seniors are forcing first years to do humiliating things at night",
+  "category": "HAR"
+ },
+ {
+  "text": "I keep getting threatening messages from someone in my batch",
+  "category": "HAR"
+ },
+ {
+  "text": "Koi mera peecha kar raha hai corridor mein",
+  "category": "HAR"
+ },
+ {
+  "text": "A stranger is passing comments at girls near the gate",
+  "category": "HAR"
+ },
+ {
+  "text": "My ex keeps waiting outside my lab and will not leave me alone",
+  "category": "HAR"
+ },
+ {
+  "text": "Someone is blackmailing me with my photos",
+  "category": "HAR"
+ },
+ {
+  "text": "Mujhe dhamki de rahe hain ki complaint ki toh dekh lenge",
+  "category": "HAR"
+ },
+ {
+  "text": "The shopkeeper touched me inappropriately",
+  "category": "HAR"
+ },
+ {
+  "text": "First year boys are being made to stand in the corridor by seniors and are scared",
+  "category": "HAR"
+ },
+ {
+  "text": "There is smoke coming from the switchboard on second floor",
+  "category": "HAZ"
+ },
+ {
+  "text": "Smells like gas near the mess kitchen",
+  "category": "HAZ"
+ },
+ {
+  "text": "A live wire is hanging over the footpath after the storm",
+  "category": "HAZ"
+ },
+ {
+  "text": "Teesre floor pe aag lagi hai",
+  "category": "HAZ"
+ },
+ {
+  "text": "The geyser is sparking whenever we switch it on",
+  "category": "HAZ"
+ },
+ {
+  "text": "Water is leaking onto the electric panel in the corridor",
+  "category": "HAZ"
+ },
+ {
+  "text": "Dustbin behind the hall is burning",
+  "category": "HAZ"
+ },
+ {
+  "text": "I got an electric shock from the water cooler",
+  "category": "HAZ"
+ },
+ {
+  "text": "Lab mein chemical gir gaya hai aur dhuan nikal raha hai",
+  "category": "HAZ"
+ },
+ {
+  "text": "A tree has fallen on the power line near the staff quarters",
+  "category": "HAZ"
+ },
+ {
+  "text": "My friend has stopped talking to everyone and I am really worried about him tonight",
+  "category": "CRS"
+ },
+ {
+  "text": "I am having a panic attack and I am alone in my room",
+  "category": "CRS"
+ },
+ {
+  "text": "She has locked herself in her room and is crying, please send someone she can talk to",
+  "category": "CRS"
+ },
+ {
+  "text": "Main bahut pareshan hoon, kisi se baat karni hai",
+  "category": "CRS"
+ },
+ {
+  "text": "Everything feels hopeless after the results and I need to talk to someone now",
+  "category": "CRS"
+ },
+ {
+  "text": "My roommate said he can't go on like this, I do not know what to do",
+  "category": "CRS"
+ },
+ {
+  "text": "I feel overwhelmed and cannot calm down, can a counsellor call me",
+  "category": "CRS"
+ },
+ {
+  "text": "Dost do din se kamre se bahar nahi nikla aur ro raha hai",
+  "category": "CRS"
+ },
+ {
+  "text": "He gave away his things and left a goodbye note, please hurry",
+  "category": "CRS"
+ },
+ {
+  "text": "I do not feel okay being alone right now",
+  "category": "CRS"
+ },
+ {
+  "text": "The street light on the road behind the hall has not worked for a week",
+  "category": "UNS"
+ },
+ {
+  "text": "The lock on the back gate is broken",
+  "category": "UNS"
+ },
+ {
+  "text": "The path to the lake is completely dark at night",
+  "category": "UNS"
+ },
+ {
+  "text": "Stray dogs gather near the cycle stand every evening",
+  "category": "UNS"
+ },
+ {
+  "text": "Hall ke peeche wale raste pe andhera rehta hai",
+  "category": "UNS"
+ },
+ {
+  "text": "A manhole cover is missing beside the workshop road",
+  "category": "UNS"
+ },
+ {
+  "text": "The railing on the terrace stairs is loose",
+  "category": "UNS"
+ },
+ {
+  "text": "There is no guard at the side entrance after 11 pm",
+  "category": "UNS"
+ },
+ {
+  "text": "The CCTV near the parking area looks disconnected",
+  "category": "UNS"
+ },
+ {
+  "text": "Bushes have grown over the footpath so nobody can see who is there",
+  "category": "UNS"
+ }
+]
