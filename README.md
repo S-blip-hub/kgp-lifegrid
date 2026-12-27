@@ -53,6 +53,7 @@ flowchart LR
 - A case book that merges repeat presses, escalates unacknowledged cases, queues cases when everyone is busy, and refuses to close a case before safety is confirmed and follow-ups are recorded.
 - Role-based views (counselling notes stay with counselling; admin sees anonymised counts only).
 - A drill simulator that produces the pilot metrics.
+- Triage of typed reports in English and Hinglish: a language model suggests the category and fixed rules decide what is safe (`src/triage.ts`).
 
 **`dashboard/`: command dashboard mock-up** for the control room, driven by the drill output.
 
@@ -72,6 +73,18 @@ Twelve simulated drill sessions on the five pilot nodes (131 alerts, seed 7), wi
 These numbers test the workflow logic under assumed behaviour. They are not evidence of real-world performance; that comes from the volunteer drills in weeks 7–8 of the pilot.
 
 ![Dashboard mock-up](docs/dashboard.png)
+
+## Report triage results
+
+62 invented reports in English and Hinglish (`backend/eval/reports.json`), run on a free Colab GPU with open-source models:
+
+| | Right category | Urgency not understated | Sent to a person | Understated and not seen by a person |
+|---|---:|---:|---:|---:|
+| Keyword rules only | 64.5% | 100% | 100% | 0 |
+| Qwen 2.5 7B + rules | 80.6% | 96.8% | 48.4% | 0 |
+| Llama 3.1 8B + rules | 79.0% | 96.8% | 51.6% | 0 |
+
+Without a model every report is read by a person, so the model halves the reading load and files more reports correctly. It can raise the urgency of a report but never lower it below what the rules found, and unclear reports go to the control room. With Qwen, one of the crisis reports was filed under another equally urgent category without a person reading it first, so counselling staff must still be able to see every urgent case. The reports were written for this test, not collected from students.
 
 ## Running it
 
