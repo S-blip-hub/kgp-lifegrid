@@ -12,6 +12,8 @@ It is designed to strengthen the institute's existing systems (SETU, SARTH, secu
 
 **Status: TRL 2, technology concept formulated.** This repository holds the concept documentation and the software for the pilot's routing simulation and dashboard mock-up. No LifeNode has been deployed and no real student data is used.
 
+**Try it:** the [command dashboard](https://s-blip-hub.github.io/kgp-lifegrid/dashboard/) replays a simulated drill in the browser.
+
 **Stack:** C++ (LifeNode logic) · TypeScript on Node.js (backend and drill simulation) · HTML, CSS, JavaScript (dashboard) · Make
 
 ## Documentation
